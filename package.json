@@ -1,0 +1,1 @@
+{ "name": "anjana-site", "private": true, "scripts": { "dev": "npx serve -s . -l 3000" } }
